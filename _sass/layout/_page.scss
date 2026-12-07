@@ -107,6 +107,36 @@
   }
 }
 
+.edu-exp-entry {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+.edu-exp-entry__logo {
+  flex: 0 0 auto;
+  box-sizing: border-box;
+  width: 48px;
+  height: 48px;
+  padding: 4px;
+  object-fit: contain;
+  background-color: #fff;
+  border-radius: 6px;
+}
+
+.edu-exp-entry__details {
+  min-width: 0;
+
+  h3 {
+    margin-top: 0;
+  }
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+}
+
 .page__hero {
   position: relative;
   margin-bottom: 2em;
